@@ -30,7 +30,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = os.environ["SECRET_KEY"]
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 # DEBUG = True
 
 ALLOWED_HOSTS = ["hromada-c22dc5c6ab5c.herokuapp.com", "hromada.me", "www.hromada.me"]
